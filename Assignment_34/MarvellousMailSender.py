@@ -69,7 +69,7 @@ def send_mail_with_attachment(sender, app_password, receiver, subject, body, att
 
 def main():
     sender_email = "demo.shan24@gmail.com"
-    app_password = "rjkgsuuhrlvqesmi"
+    app_password = ""
     reciever_mail = "cpshantanu5@gmail.com" 
 
     subject = "Test Mail from Python Script"
